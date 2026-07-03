@@ -1,0 +1,12 @@
+*.class
+bin/
+build/
+.metadata/
+.classpath
+.project
+.settings/
+.netbeans/
+.nbproject/
+nbproject/
+build/
+dist/
